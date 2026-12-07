@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "api/submit.js": { "maxDuration": 15, "includeFiles": "data/messages.json" }
+  }
+}

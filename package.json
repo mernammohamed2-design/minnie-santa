@@ -1,0 +1,8 @@
+{
+  "name": "minnie-santa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minnie Santa – a magical Christmas surprise from Minnie Design",
+  "engines": { "node": ">=18" },
+  "scripts": { "dev": "vercel dev" }
+}
